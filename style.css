@@ -1,0 +1,45 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+}
+.wrapper{
+    width: 300px;
+    display: inline block;
+    margin: 0 auto;
+}
+.header{
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    font-size: 60px;
+    color: white;
+    background-color: black;
+    padding: 0 20px;
+    border-radius: 10px 10px 0 0;
+}
+.body{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.zero{
+    grid-column: span 2;
+    border-radius: 0 0 0 10px;
+}
+.equally{
+    border-radius: 0 0 10px 0;
+}
+button{
+    border: 1px solid black;
+    height: 60px;
+    font-size: 30px;
+    background-color: gray;
+    color: white;
+}
+.interactions{
+    background-color: rgb(88, 88, 88);
+}
+.operator{
+    background-color: orange;
+}
